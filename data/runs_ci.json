@@ -1,5 +1,26 @@
 [
   {
+    "id": 47016396575,
+    "source": "github-actions",
+    "simulator": "verilator",
+    "run_number": 30,
+    "status": "completed",
+    "conclusion": "failure",
+    "html_url": "https://github.com/Alex230805/cva6_local/actions/runs/47016396575",
+    "head_branch": "dependabot/submodules/verif/core-v-verif-f93b9a0",
+    "head_sha": "90208c28",
+    "event": "push",
+    "created_at": "2026-12-03T02:01:47Z",
+    "updated_at": "2026-12-03T02:03:10Z",
+    "run_started_at": "2026-12-03T02:01:47Z",
+    "duration_seconds": 83,
+    "total_jobs": 0,
+    "passed_jobs": 0,
+    "failed_jobs": 0,
+    "skipped_jobs": 0,
+    "jobs": []
+  },
+  {
     "id": 45676727469,
     "source": "github-actions",
     "simulator": "verilator",
