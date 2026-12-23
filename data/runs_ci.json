@@ -21,6 +21,27 @@
     "jobs": []
   },
   {
+    "id": 51408197054,
+    "source": "github-actions",
+    "simulator": "verilator",
+    "run_number": 32,
+    "status": "completed",
+    "conclusion": "failure",
+    "html_url": "https://github.com/Alex230805/cva6_local/actions/runs/51408197054",
+    "head_branch": "dependabot/submodules/verif/sim/dv-29bc7a3",
+    "head_sha": "7b5e32b7",
+    "event": "push",
+    "created_at": "2026-12-23T18:34:30Z",
+    "updated_at": "2026-12-23T18:49:29Z",
+    "run_started_at": "2026-12-23T18:34:30Z",
+    "duration_seconds": 899,
+    "total_jobs": 0,
+    "passed_jobs": 0,
+    "failed_jobs": 0,
+    "skipped_jobs": 0,
+    "jobs": []
+  },
+  {
     "id": 47016404748,
     "source": "github-actions",
     "simulator": "verilator",
